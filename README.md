@@ -52,11 +52,11 @@ Aplikasi ini dibangun di atas **Laravel 12** dengan **Inertia.js + React 19 + Ty
 ### Alur status berita
 
 ```text
-draft ──(kirim untuk approval)──▶ pending ──(admin approve)──▶ approved
-  ▲                                  │
-  │                              (admin reject)
-  │                                  ▼
-  └──────────── dikirim ulang ◀── rejected
+draft ──(kirim)──▶ pending ──(approve)──▶ approved
+                     │
+                  (reject)
+                     ▼
+                  rejected ──(kirim ulang)──▶ pending
 ```
 
 ## Teknologi
